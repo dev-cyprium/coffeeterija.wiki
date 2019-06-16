@@ -1,1 +1,2 @@
-Welcome to the coffeeterija wiki!
+# Welcome to the coffeeterija wiki!
+
