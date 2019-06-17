@@ -8,7 +8,7 @@ Using this pattern we can swap interfaces one by one, without even changing busi
 
 A command looks like this:
 ```c#
-public IExampleCommand : ICommand<ExampleRequestDTO, ExampleResponseDTO> {
+public interface IExampleCommand : ICommand<ExampleRequestDTO, ExampleResponseDTO> {
     /* Implementation */
 }
 ```
