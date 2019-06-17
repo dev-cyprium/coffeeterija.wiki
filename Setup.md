@@ -18,4 +18,10 @@ You'll also need a `secrets.json` file in the root of the `coffeterija.api`, and
 }
 ```
 
+Also make sure to sync with the database using EF CLI:
+```bash
+dotnet ef database update
+```
+This will populate the database with table, index and relations data.
+
 That's it! You're ready to launch the project now!
