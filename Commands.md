@@ -15,7 +15,7 @@ This means that the command takes a DTO in form of a requests and gives a DTO re
 Later, we decide on which library will handle the command. In case of this project ( for now ), we use Entity Framework as the implementation. So we make a class that'll implement this command in context of a Entity Framework.
 
 Once we do that, we just need to let the *.NET API Core project*, using the builder:
-```
+```c#
 builder.AddTransient<IExampleCommand, EFExampleCommand>();
 ```
 
