@@ -28,6 +28,10 @@ The solution includes several projects with encapsulated functionalities:
 
 ![Project Structure](https://raw.githubusercontent.com/dev-cyprium/coffeeterija/master/Wiki/ProjectStucture.png)
 
+## Thee database structure
+This project uses PostgreSQL as it's driving database engine. The database looks like this:
+![Database Diagram](https://raw.githubusercontent.com/dev-cyprium/coffeeterija/master/Wiki/DbSchema.png)
+
 ## The technology stack
 This platform was coded in the following environment: 
  - MacOS Mojave
